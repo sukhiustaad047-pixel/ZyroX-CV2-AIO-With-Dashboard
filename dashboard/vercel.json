@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/v1/:path*",
+      "destination": "http://zyrox-dev.duckdns.org:9110/api/v1/:path*"
+    }
+  ]
+}
